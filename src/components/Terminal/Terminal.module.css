@@ -1,0 +1,117 @@
+.container {
+  background: #0a0a0a;
+  color: #00ff00;
+  font-family: monospace;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.header {
+  background: #1a1a1a;
+  padding: 0.5rem 1rem;
+  border-bottom: 1px solid #333;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.red {
+  background: #ff5f56;
+}
+
+.yellow {
+  background: #ffbd2e;
+}
+
+.green {
+  background: #27c93f;
+}
+
+.title {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.output {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.line {
+  margin: 0.25rem 0;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+}
+
+.inputRow {
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-top: 1px solid #333;
+}
+
+.prompt {
+  color: #00ff00;
+}
+
+.input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #00ff00;
+  font-family: monospace;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.caret {
+  color: #00ff00;
+}
+
+.footer {
+  padding: 0.5rem 1rem;
+  font-size: 0.85rem;
+  color: #666;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+
+.footer code {
+  color: #00ff00;
+  padding: 0 0.25rem;
+}
+
+/* Custom scrollbar for terminal */
+.output::-webkit-scrollbar {
+  width: 8px;
+}
+
+.output::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+.output::-webkit-scrollbar-thumb {
+  background: #00ff00;
+  border-radius: 4px;
+}
+
+.output::-webkit-scrollbar-thumb:hover {
+  background: #00cc00;
+}
