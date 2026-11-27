@@ -1,26 +1,35 @@
-import React, { useState } from 'react';
-import Terminal from './components/Terminal/Terminal';
-import Modern from './components/Modern/Modern';
+import { useState } from 'react';
+import Bento from './components/Bento/Bento';
+import Cards from './components/Cards/Cards';
 import ToggleButton from './components/ToggleButton/ToggleButton';
 import { portfolioData } from './data/portfolioData';
-import './App.css';
+
+const LAYOUTS = ['bento', 'cards'];
+
+// ?view=cards in the URL wins, then the visitor's last choice, then Bento.
+function initialLayout() {
+  const fromUrl = new URLSearchParams(window.location.search).get('view');
+  if (LAYOUTS.includes(fromUrl)) return fromUrl;
+  try {
+    const saved = localStorage.getItem('layout');
+    if (LAYOUTS.includes(saved)) return saved;
+  } catch { /* storage blocked: fall back to default */ }
+  return 'bento';
+}
 
 function App() {
-  const [mode, setMode] = useState('modern');
+  const [layout, setLayout] = useState(initialLayout);
 
-  const handleToggle = () => {
-    setMode(prevMode => prevMode === 'modern' ? 'terminal' : 'modern');
+  const change = (next) => {
+    setLayout(next);
+    try { localStorage.setItem('layout', next); } catch { /* ignore */ }
   };
 
   return (
-    <div className="app">
-      <ToggleButton mode={mode} onToggle={handleToggle} />
-      {mode === 'modern' ? (
-        <Modern data={portfolioData} />
-      ) : (
-        <Terminal data={portfolioData} />
-      )}
-    </div>
+    <>
+      {layout === 'cards' ? <Cards data={portfolioData} /> : <Bento data={portfolioData} />}
+      <ToggleButton layout={layout} onChange={change} />
+    </>
   );
 }
 

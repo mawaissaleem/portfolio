@@ -1,47 +1,38 @@
-.toggleButton {
+.toggle {
   position: fixed;
-  top: 1rem;
-  right: 1rem;
-  z-index: 9999;
-  padding: 0.75rem 1.5rem;
-  border-radius: 8px;
+  right: 18px;
+  bottom: 18px;
+  z-index: 100;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(24, 24, 27, .85);
+  border: 1px solid #3f3f46;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+}
+
+.toggle button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  background: none;
+  color: #a1a1aa;
+  font: 600 13px 'Inter', sans-serif;
   cursor: pointer;
-  font-weight: 600;
-  font-size: 0.9rem;
-  transition: all 0.3s ease;
-  border: none;
+  transition: background .2s, color .2s;
 }
 
-.modern {
-  background: #00ff88;
-  color: #0a0e27;
-  font-family: 'Inter', sans-serif;
-  box-shadow: 0 4px 15px rgba(0, 255, 136, 0.3);
-}
+.toggle button:hover { color: #fafafa; }
+.toggle button:focus-visible { outline: 2px solid #a3e635; outline-offset: 2px; }
 
-.modern:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 255, 136, 0.4);
+.toggle .on {
+  background: #a3e635;
+  color: #0a0a0a;
 }
-
-.terminal {
-  background: #0a0a0a;
-  color: #00ff00;
-  border: 1px solid #00ff00;
-  font-family: monospace;
-  box-shadow: 0 4px 15px rgba(0, 255, 0, 0.3);
-}
-
-.terminal:hover {
-  background: #1a1a1a;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(0, 255, 0, 0.4);
-}
-
-/* Responsive */
-@media (max-width: 640px) {
-  .toggleButton {
-    padding: 0.6rem 1.2rem;
-    font-size: 0.85rem;
-  }
-}
+.toggle .on:hover { color: #0a0a0a; }
