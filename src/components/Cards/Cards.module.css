@@ -15,6 +15,7 @@
 .r1 { display: grid; grid-template-columns: 1fr 1.25fr; gap: 18px; }
 .r2 { display: grid; grid-template-columns: 1.1fr 1.15fr .95fr; gap: 18px; }
 .r3 { display: grid; grid-template-columns: 1.1fr 1.15fr .95fr; gap: 18px; }
+.col { display: flex; flex-direction: column; gap: 18px; }
 .r4 { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; }
 
 .btn { display: inline-flex; align-items: center; gap: 8px; border: 1px solid var(--lime); border-radius: 999px; padding: 8px 16px; font: 500 13px 'Inter', sans-serif; transition: background .2s, color .2s; }

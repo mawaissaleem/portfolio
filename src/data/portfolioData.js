@@ -152,8 +152,10 @@ export const portfolioData = {
   ],
 
   certifications: [
+    { name: "First Principles of Computer Vision Specialization", provider: "Columbia University", link: "https://coursera.org/verify/specialization/YML5AEIECYPD" },
+    { name: "Reinforcement Learning Specialization", provider: "University of Alberta", link: "https://coursera.org/verify/specialization/H02OJIRUGU7D" },
+    { name: "Deep Learning Specialization", provider: "DeepLearning.AI", link: "https://coursera.org/verify/specialization/QTZ699371US3" },
     { name: "Machine Learning Specialization", provider: "Coursera", link: "https://coursera.org/verify/specialization/LSE7LBJEUH2D" },
-    { name: "Deep Learning Specialization", provider: "Coursera", link: "https://coursera.org/verify/specialization/QTZ699371US3" },
     { name: "What is Data Science?", provider: "Coursera", link: "https://www.coursera.org/verify/85PNRZVYO67N" },
     { name: "Tools for Data Science", provider: "Coursera", link: "https://coursera.org/verify/9FRL6PAQGUHJ" },
     { name: "Data Science Methodology", provider: "Coursera", link: "https://coursera.org/verify/PXP1AEP3NUPJ" }

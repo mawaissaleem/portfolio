@@ -87,13 +87,20 @@ function Cards({ data }) {
       </div>
 
       <div className={s.r3}>
-        <section className={s.card}>
-          <h3>Experience &amp; Education</h3>
-          {[...experience.map(e => ({ k: e.title, a: e.title, b: `${e.org} · ${e.detail}`, w: e.when })),
-            ...education.map(e => ({ k: e.degree, a: e.degree, b: `${e.org} · ${e.detail}`, w: e.when }))].map(r => (
-            <div key={r.k} className={s.row}><div><b>{r.a}</b><small>{r.b}</small></div><span>{r.w}</span></div>
-          ))}
-        </section>
+        <div className={s.col}>
+          <section className={s.card}>
+            <h3>Experience</h3>
+            {experience.map(e => (
+              <div key={e.title} className={s.row}><div><b>{e.title}</b><small>{e.org} · {e.detail}</small></div><span>{e.when}</span></div>
+            ))}
+          </section>
+          <section className={s.card}>
+            <h3>Education</h3>
+            {education.map(e => (
+              <div key={e.degree} className={s.row}><div><b>{e.degree}</b><small>{e.org} · {e.detail}</small></div><span>{e.when}</span></div>
+            ))}
+          </section>
+        </div>
 
         <section className={s.card}>
           <h3>More Projects</h3>

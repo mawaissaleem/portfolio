@@ -80,6 +80,10 @@ function Bento({ data }) {
               <span className={s.year}>{e.when}</span>
             </div>
           ))}
+        </div>
+
+        <div className={`${s.t} ${s.edu}`}>
+          <span className={s.lbl}>Education</span>
           {education.map(e => (
             <div key={e.degree} className={s.row}>
               <div><h4>{e.degree}</h4><small>{e.org} · {e.detail}</small></div>
