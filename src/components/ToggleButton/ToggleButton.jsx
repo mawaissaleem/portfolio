@@ -2,6 +2,7 @@ import Icon from '../Icon';
 import styles from './ToggleButton.module.css';
 
 const options = [
+  { id: 'detection', label: 'Detection', icon: 'target' },
   { id: 'bento', label: 'Bento', icon: 'grid' },
   { id: 'cards', label: 'Cards', icon: 'cards' }
 ];

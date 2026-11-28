@@ -14,6 +14,12 @@ export const portfolioData = {
     bio: "MSc in Robotics & AI. I build local-first software tools and intelligent systems, and I'm getting back into robotics, computer vision and ROS.",
     location: "Pakistan",
     status: "Open to new opportunities",
+    statement: "I turn sensor data into decisions, and decisions into motion.",
+    about: [
+      "I'm a data scientist and robotics engineer. My work runs from pilot-cognition models (SOAR, reinforcement learning, HTN, behavior trees) and DIS simulation at NASTP, to ROS robots, forecasting models and local-first desktop and web tools.",
+      "I hold an MSc in Robotics & Intelligent Machines from NUST. My thesis built an ML simulator that forecasts indoor climate three months ahead at RMSE 0.077."
+    ],
+    languages: "English, Urdu",
     email: "mawaissaleem932595@gmail.com",
     photo: "images/awais.jpg",
     cv: "cv/Muhammad_Awais_Saleem_CV.pdf"
@@ -41,6 +47,7 @@ export const portfolioData = {
   projects: [
     {
       name: "Nexus",
+      category: "tools",
       featured: true,
       icon: "terminal",
       image: "images/projects/nexus.jpg",
@@ -51,6 +58,7 @@ export const portfolioData = {
     },
     {
       name: "lang-reader",
+      category: "tools",
       featured: true,
       icon: "languages",
       image: "images/projects/lang-reader.jpg",
@@ -61,6 +69,7 @@ export const portfolioData = {
     },
     {
       name: "dossier",
+      category: "tools",
       featured: true,
       icon: "file",
       image: "images/projects/dossier.jpg",
@@ -71,6 +80,7 @@ export const portfolioData = {
     },
     {
       name: "Multimodal RAG",
+      category: "ml",
       featured: true,
       icon: "search",
       image: "images/projects/rag.jpg",
@@ -81,6 +91,7 @@ export const portfolioData = {
     },
     {
       name: "Autonomous Industrial Robot",
+      category: "robotics",
       featured: true,
       icon: "robot",
       image: "images/projects/robot.jpg",
@@ -91,6 +102,7 @@ export const portfolioData = {
     },
     {
       name: "Differential Drive Robot",
+      category: "robotics",
       icon: "route",
       image: "images/projects/diff-drive.jpg",
       description: "Kinematic model and proportional control for precise target reaching.",
@@ -99,18 +111,21 @@ export const portfolioData = {
     },
     {
       name: "Warehouse Mapping (TurtleBot4)",
+      category: "robotics",
       icon: "map",
       description: "Gazebo simulation that maps a warehouse and auto-docks at low battery.",
       tags: ["ROS", "SLAM", "Gazebo"]
     },
     {
       name: "Robot Localization (TurtleBot3)",
+      category: "robotics",
       icon: "target",
       description: "YOLOv3 object detection for precise indoor localization.",
       tags: ["YOLO", "Gazebo"]
     },
     {
       name: "Radar Clutter Modeling",
+      category: "simulation",
       icon: "radar",
       description: "Terrain-based visibility and occlusion modeling with polar plots.",
       tags: ["Python", "NumPy"],
@@ -119,14 +134,25 @@ export const portfolioData = {
   ],
 
   experience: [
-    { when: "2025 — now", title: "Data Scientist", org: "NASTP", detail: "SOAR, RL, HTN, behavior trees, DIS" },
-    { when: "2024 — 2025", title: "Asset Integrity Engineer", org: "Softoo", detail: "point clouds, anomaly detection" },
-    { when: "2024", title: "Research Intern", org: "Coventry University, UK", detail: "indoor climate forecasting" }
+    { when: "2025 — now", title: "Data Scientist", org: "NASTP", detail: "SOAR, RL, HTN, behavior trees, DIS",
+      period: "Apr 2025 to now", orgFull: "NASTP, National Aerospace Science & Technology Park",
+      summary: "Pilot cognition for autonomous agents with SOAR, reinforcement learning, HTN and behavior trees. DIS simulation environments and a Next.js + FastAPI exercise control system.",
+      tags: ["SOAR", "RL", "DIS", "FastAPI"] },
+    { when: "2024 — 2025", title: "Asset Integrity Engineer", org: "Softoo", detail: "point clouds, anomaly detection",
+      period: "Sep 2024 to Feb 2025", orgFull: "Softoo",
+      summary: "Corrosion assessment of oil and gas assets from CAD models and point clouds, with ML for anomaly detection.",
+      tags: ["Point clouds", "ISO 21457"] },
+    { when: "2024", title: "Research Intern", org: "Coventry University, UK", detail: "indoor climate forecasting",
+      period: "Jan to Feb 2024", orgFull: "Coventry University, UK",
+      summary: "Long-term indoor climate forecasting with ML simulators under weather uncertainty.",
+      tags: ["Forecasting", "Fully funded"] }
   ],
 
   education: [
-    { when: "2022 — 2025", degree: "MSc Robotics & Intelligent Machines", org: "NUST", detail: "GPA 3.7" },
-    { when: "2018 — 2022", degree: "BE Mechatronics", org: "KIET", detail: "GPA 3.77" }
+    { when: "2022 — 2025", degree: "MSc Robotics & Intelligent Machines", org: "NUST", detail: "GPA 3.7",
+      orgFull: "National University of Sciences and Technology (NUST), Islamabad", note: "GPA 3.7 / 4 · thesis RMSE 0.077" },
+    { when: "2018 — 2022", degree: "BE Mechatronics", org: "KIET", detail: "GPA 3.77",
+      orgFull: "Karachi Institute of Economics and Technology (KIET), Karachi", note: "GPA 3.77 / 4 · EOD robot thesis" }
   ],
 
   thesis: {
@@ -149,6 +175,16 @@ export const portfolioData = {
     { name: "SQLite", icon: "sqlite/sqlite-original" },
     { name: "Docker", icon: "docker/docker-original" },
     { name: "Linux", icon: "linux/linux-original" }
+  ],
+
+  // grouped skills for the Detection layout; color = class color in that layout
+  skills: [
+    { group: "Robotics", color: "blue", items: ["ROS", "Gazebo", "MoveIt", "RViz", "SLAM", "Control Systems"] },
+    { group: "AI & machine learning", color: "magenta", items: ["Machine Learning", "Deep Learning", "Reinforcement Learning", "Computer Vision", "PyTorch", "OpenCV", "LangChain", "ChromaDB"] },
+    { group: "Simulation & autonomy", color: "amber", items: ["DIS (IEEE 1278)", "WebLVC", "HTN", "SOAR", "Behavior Trees"] },
+    { group: "Languages & frameworks", color: "teal", items: ["Python", "C/C++", "TypeScript", "MATLAB", "Qt", "Next.js", "React", "FastAPI", "SQLite"] },
+    { group: "Engineering & hardware", color: "violet", items: ["SolidWorks", "Ansys", "AutoCAD", "Navisworks", "Arduino", "ESP32", "Raspberry Pi", "PLC"] },
+    { group: "Tools", color: "grey", items: ["Docker", "Git", "Linux", "LaTeX"] }
   ],
 
   certifications: [
