@@ -105,23 +105,21 @@ function Detection({ data }) {
         onLeaveBack: () => it.classList.remove(s.lit)
       }));
 
-      // Projects: on desktop the section pins and vertical scroll slides the strip sideways.
+      // Projects: the section pins and vertical scroll slides the strip sideways, at every screen width.
       const pinEl = root.current.querySelector('[data-pin]');
-      if (desktop) {
-        pinEl.parentElement.classList.add(s.pinned); // before measuring: pinned cards are sized to the screen height
-        const strip = viewport.current.firstElementChild;
-        const dist = () => Math.max(0, strip.scrollWidth - viewport.current.clientWidth);
-        const tween = gsap.to(strip, {
-          x: () => -dist(), ease: 'none',
-          scrollTrigger: {
-            // too tall for the screen: pin by the bottom edge so the cards and counter stay visible
-            trigger: pinEl, start: () => (pinEl.offsetHeight > innerHeight - 72 ? 'bottom bottom' : 'top 72px'), end: () => '+=' + dist(),
-            pin: true, scrub: 0.6, invalidateOnRefresh: true,
-            onUpdate: (self) => updateFrames(self.progress)
-          }
-        });
-        stripST.current = tween.scrollTrigger;
-      }
+      pinEl.parentElement.classList.add(s.pinned); // before measuring: pinned cards are sized to the screen height
+      const strip = viewport.current.firstElementChild;
+      const dist = () => Math.max(0, strip.scrollWidth - viewport.current.clientWidth);
+      const tween = gsap.to(strip, {
+        x: () => -dist(), ease: 'none',
+        scrollTrigger: {
+          // too tall for the screen: pin by the bottom edge so the cards and counter stay visible
+          trigger: pinEl, start: () => (pinEl.offsetHeight > innerHeight - 72 ? 'bottom bottom' : 'top 72px'), end: () => '+=' + dist(),
+          pin: true, scrub: 0.6, invalidateOnRefresh: true,
+          onUpdate: (self) => updateFrames(self.progress)
+        }
+      });
+      stripST.current = tween.scrollTrigger;
       return () => {
         items.forEach(it => it.classList.add(s.lit));
         stripST.current = null;
