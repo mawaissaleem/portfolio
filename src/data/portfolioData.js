@@ -113,6 +113,7 @@ export const portfolioData = {
       name: "Warehouse Mapping (TurtleBot4)",
       category: "robotics",
       icon: "map",
+      image: "images/projects/warehouse.jpg",
       description: "Gazebo simulation that maps a warehouse and auto-docks at low battery.",
       tags: ["ROS", "SLAM", "Gazebo"]
     },
@@ -120,6 +121,7 @@ export const portfolioData = {
       name: "Robot Localization (TurtleBot3)",
       category: "robotics",
       icon: "target",
+      image: "images/projects/localization.jpg",
       description: "YOLOv3 object detection for precise indoor localization.",
       tags: ["YOLO", "Gazebo"]
     },
@@ -127,6 +129,7 @@ export const portfolioData = {
       name: "Radar Clutter Modeling",
       category: "simulation",
       icon: "radar",
+      image: "images/projects/radar.jpg",
       description: "Terrain-based visibility and occlusion modeling with polar plots.",
       tags: ["Python", "NumPy"],
       repo: "https://github.com/mawaissaleem/radar-clutter-modeling"
