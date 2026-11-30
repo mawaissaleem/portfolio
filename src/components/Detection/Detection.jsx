@@ -158,7 +158,7 @@ function Detection({ data }) {
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </nav>
-        <a className={`${s.pill} ${s.solid}`} href={asset(profile.cv)} target="_blank" rel="noreferrer">Resume</a>
+        <a className={`${s.pill} ${s.solid}`} href={asset(profile.cv)} target="_blank" rel="noreferrer">CV</a>
       </header>
 
       <section className={s.hero} data-hero>
@@ -177,7 +177,7 @@ function Detection({ data }) {
             </p>
             <div className={s.ctas}>
               <a className={`${s.pill} ${s.solid}`} href="#projects">See projects</a>
-              <a className={`${s.pill} ${s.ghost}`} href={asset(profile.cv)} target="_blank" rel="noreferrer">Open resume</a>
+              <a className={`${s.pill} ${s.ghost}`} href={asset(profile.cv)} target="_blank" rel="noreferrer">Open CV</a>
             </div>
           </div>
           <figure className={s.portrait}>
@@ -257,6 +257,7 @@ function Detection({ data }) {
                 <time>{e.when.replace('—', 'to')}</time>
                 <h3>{e.degree}</h3>
                 <p>{e.orgFull}</p>
+                {e.thesis && <p className={s.thesis}>Thesis: {e.thesis}</p>}
                 <span>{e.note}</span>
               </article>
             ))}
@@ -340,13 +341,12 @@ function Detection({ data }) {
 
       <section id="contact" className={s.sec}>
         <div className={s.c}>
-          <h2 className={s.ct}>Let's build something.</h2>
+          <h2 className={s.ct}>Contact me</h2>
           <p className={s.intro}>Open to robotics, ML and software roles, and research collaborations. I usually reply within a day.</p>
           <div className={s.row}>
             <a className={`${s.pill} ${s.solid}`} href={`mailto:${profile.email}`}>Email me</a>
             <a className={`${s.pill} ${s.ghost}`} href={links.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
             <a className={`${s.pill} ${s.ghost}`} href={links.github} target="_blank" rel="noreferrer">GitHub</a>
-            <a className={`${s.pill} ${s.ghost}`} href={asset(profile.cv)} target="_blank" rel="noreferrer">Download CV</a>
           </div>
         </div>
       </section>

@@ -106,6 +106,7 @@
 .edu time { padding-top: 0; }
 .edu p { color: var(--ink-2); }
 .edu span { font: 500 12px var(--mono); color: var(--teal); }
+.edu .thesis { font-style: italic; }
 
 /* certifications */
 .certs { margin-top: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; }
