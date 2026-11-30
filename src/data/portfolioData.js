@@ -144,12 +144,11 @@ export const portfolioData = {
   ],
 
   certifications: [
-    { name: "First Principles of Computer Vision Specialization", provider: "Columbia University", link: "https://coursera.org/verify/specialization/YML5AEIECYPD" },
-    { name: "Reinforcement Learning Specialization", provider: "University of Alberta", link: "https://coursera.org/verify/specialization/H02OJIRUGU7D" },
-    { name: "Deep Learning Specialization", provider: "DeepLearning.AI", link: "https://coursera.org/verify/specialization/QTZ699371US3" },
-    { name: "Machine Learning Specialization", provider: "Coursera", link: "https://coursera.org/verify/specialization/LSE7LBJEUH2D" },
-    { name: "What is Data Science?", provider: "Coursera", link: "https://www.coursera.org/verify/85PNRZVYO67N" },
-    { name: "Tools for Data Science", provider: "Coursera", link: "https://coursera.org/verify/9FRL6PAQGUHJ" },
-    { name: "Data Science Methodology", provider: "Coursera", link: "https://coursera.org/verify/PXP1AEP3NUPJ" }
+    { name: "First Principles of Computer Vision Specialization", provider: "Columbia University", issued: "Oct 2026", link: "https://coursera.org/verify/specialization/YML5AEIECYPD" },
+    { name: "Software Architecture & Technology of Large Scale Systems", provider: "Udemy", issued: "Sep 2026", link: "https://www.udemy.com/certificate/UC-68637a63-5e41-4d8b-991f-9592091b19b0/" },
+    { name: "Reinforcement Learning Specialization", provider: "University of Alberta", issued: "Aug 2026", link: "https://coursera.org/verify/specialization/H02OJIRUGU7D" },
+    { name: "Deep Learning Specialization", provider: "DeepLearning.AI", issued: "Apr 2025", link: "https://www.coursera.org/account/accomplishments/specialization/QTZ699371US3" },
+    { name: "Machine Learning Specialization", provider: "DeepLearning.AI", issued: "May 2023", link: "https://coursera.org/verify/specialization/LSE7LBJEUH2D" },
+    { name: "Building Web Applications in PHP", provider: "University of Michigan", issued: "Feb 2021", link: "https://coursera.org/verify/8NFBNGLHHFFM" }
   ]
 };

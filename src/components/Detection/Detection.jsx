@@ -43,7 +43,7 @@ function Detection({ data }) {
 
   const order = (p) => CATEGORIES.findIndex(c => c.id === p.category);
   const shown = projects.filter(p => filter === 'all' || p.category === filter).sort((a, b) => order(a) - order(b));
-  const isSpec = (c) => c.name.endsWith('Specialization');
+  const isSpec = (c) => c.link.includes('/specialization/');
 
   // Frame counter and progress bar under the project strip, written directly so scrolling doesn't re-render the page.
   const updateFrames = (p) => {
@@ -269,13 +269,13 @@ function Detection({ data }) {
         <div className={s.c}>
           <h2 className={s.t}>Certifications<sup>{certifications.length}</sup></h2>
           <p className={s.intro}>
-            {certifications.filter(isSpec).length} Coursera specializations across vision, reinforcement learning and deep learning.
+            {certifications.filter(isSpec).length} Coursera specializations in machine learning, deep learning, reinforcement learning and computer vision, plus software architecture and web development courses.
           </p>
           <ul className={s.certs}>
             {certifications.map(c => (
               <li key={c.name} style={k(isSpec(c) ? 'magenta' : 'grey')}>
                 <a href={c.link} target="_blank" rel="noreferrer">
-                  <b>{c.name.replace(/ Specialization$/, '')}</b><small>{c.provider}</small>
+                  <b>{c.name.replace(/ Specialization$/, '')}</b><small>{c.provider} · {c.issued}</small>
                 </a>
               </li>
             ))}
